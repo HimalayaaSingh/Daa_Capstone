@@ -1,0 +1,44 @@
+{
+  "nodes": [
+    {"index": 0, "name": "Gurgaon Railway Station (Depot)", "lat": 28.4595, "lon": 77.0266},
+    {"index": 1, "name": "Cyber Hub", "lat": 28.4941, "lon": 77.0888},
+    {"index": 2, "name": "Ambience Mall", "lat": 28.5042, "lon": 77.0960},
+    {"index": 3, "name": "Medanta Hospital", "lat": 28.4394, "lon": 77.0423},
+    {"index": 4, "name": "Sector 29 Market", "lat": 28.4600, "lon": 77.0640},
+    {"index": 5, "name": "DLF Phase 3", "lat": 28.4883, "lon": 77.0962},
+    {"index": 6, "name": "Sohna Road", "lat": 28.4150, "lon": 77.0530},
+    {"index": 7, "name": "HUDA City Centre", "lat": 28.4594, "lon": 77.0724},
+    {"index": 8, "name": "Golf Course Road", "lat": 28.4660, "lon": 77.1040},
+    {"index": 9, "name": "MG Road", "lat": 28.4802, "lon": 77.0790},
+    {"index": 10, "name": "IFFCO Chowk", "lat": 28.4728, "lon": 77.0725}
+  ],
+  "parcels": [
+    {"id": "P01", "dest": 1, "weight_kg": 5, "priority": 5, "deadline_hours": 4},
+    {"id": "P02", "dest": 2, "weight_kg": 3, "priority": 4, "deadline_hours": 6},
+    {"id": "P03", "dest": 3, "weight_kg": 8, "priority": 3, "deadline_hours": 12},
+    {"id": "P04", "dest": 4, "weight_kg": 6, "priority": 2, "deadline_hours": 18},
+    {"id": "P05", "dest": 5, "weight_kg": 4, "priority": 5, "deadline_hours": 3},
+    {"id": "P06", "dest": 6, "weight_kg": 7, "priority": 1, "deadline_hours": 24},
+    {"id": "P07", "dest": 7, "weight_kg": 2, "priority": 4, "deadline_hours": 8},
+    {"id": "P08", "dest": 8, "weight_kg": 9, "priority": 3, "deadline_hours": 10},
+    {"id": "P09", "dest": 9, "weight_kg": 5, "priority": 4, "deadline_hours": 5},
+    {"id": "P10", "dest": 10, "weight_kg": 3, "priority": 2, "deadline_hours": 20},
+    {"id": "P11", "dest": 1, "weight_kg": 4, "priority": 3, "deadline_hours": 14},
+    {"id": "P12", "dest": 3, "weight_kg": 6, "priority": 5, "deadline_hours": 2},
+    {"id": "P13", "dest": 5, "weight_kg": 7, "priority": 1, "deadline_hours": 22},
+    {"id": "P14", "dest": 2, "weight_kg": 5, "priority": 4, "deadline_hours": 7},
+    {"id": "P15", "dest": 8, "weight_kg": 3, "priority": 2, "deadline_hours": 16}
+  ],
+  "edges": [
+    [0, 4], [0, 7], [0, 3],
+    [1, 5], [1, 9], [1, 10],
+    [2, 5], [2, 8],
+    [3, 6], [3, 7],
+    [4, 10], [4, 7],
+    [5, 8],
+    [7, 10],
+    [8, 9],
+    [9, 10],
+    [6, 0]
+  ]
+}
